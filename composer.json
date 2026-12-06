@@ -1,0 +1,19 @@
+{
+    "name": "evgesha/hexlet-slim-example",
+    "type": "lesson",
+    "autoload": {
+        "psr-4": {
+            "Evgesha\\HexletSlimExample\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Evgenii Ivanov",
+            "email": "ievgesha@mail.ru"
+        }
+    ],
+    "require-dev": {
+        "phpunit/phpunit": "*",
+        "squizlabs/php_codesniffer": "*"
+    }
+}
