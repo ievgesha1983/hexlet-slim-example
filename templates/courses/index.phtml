@@ -1,0 +1,12 @@
+<table>
+    <?php foreach ($courses as $course) { ?>
+        <tr>
+            <td>
+                <?= $course['id'] ?>
+            </td>
+            <td>
+                <a href="/courses/<?= $course['id'] ?>"><?= $course['name'] ?></a>
+            </td>
+        </tr>
+    <?php } ?>
+</table>
